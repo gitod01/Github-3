@@ -1,2 +1,1 @@
-console.log('Hello World A');
-console.log('Hello World B');
+console.log("Hello from D");
